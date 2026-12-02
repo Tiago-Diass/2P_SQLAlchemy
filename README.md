@@ -10,6 +10,10 @@ VS Code -> nome_ambiente_virtual/Scripts/activate
 
 # Instalador de módulo no Python -> pip
 pip install sqlalchemy alembic
+
+# Atualizar
+--upgrade 
+
 # SQL ALCHEMY -> ORM
 # ALEMBIC -> Migrar os dados para a base de dados
 
@@ -33,6 +37,10 @@ alembic init alembic
 
 # Configurar o alembic.ini com a base de dados que vai ficar associada
 # Configurar env.py
+    # Por baixo das importações
+    import sys, os
+    sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__),"..")))
+
 
 # Criar o ficheiro de configuração
 alembic revision --autogenerate -m "Create tables"
